@@ -1,0 +1,4 @@
+python-telegram-bot[job-queue]==21.6
+aiosqlite==0.20.0
+telegram
+aiocryptopay==0.4.8
